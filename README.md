@@ -1,3 +1,11 @@
+
+# ExploreIndia – Smart Travel Companion
+
+A travel companion to discover beautiful destinations across India.
+
+## Live Demo
+
+Visit Website: https://akashrai7896.github.io/exploreindia-travel-companion/
 # ExploreIndia – Smart Travel Companion
 
 ExploreIndia is a frontend-based travel companion website designed to help users discover destinations, explore basic travel information, save favourite places, and estimate trip budgets.
